@@ -7,6 +7,8 @@ out-of-key semitones (within a configurable band) while leaving in-key content
 untouched — so out-of-key pitches are filtered away **without boosting** the
 rest of the signal.
 
+![CHROMlArp plugin UI](images/screenshot.png)
+
 ## Features
 - Real-time spectrum display with the active band and selected scale overlaid
 - Clickable piano keyboard to toggle the 12 pitch classes and set the root
@@ -29,3 +31,7 @@ cmake --build build --config Release --target PitchQuantizer_VST3
 ```
 
 See [`AGENTS.md`](AGENTS.md) for Windows/toolchain details.
+
+---
+
+_Built with GLM-5.2._
