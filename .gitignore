@@ -1,0 +1,19 @@
+# Build output
+/build/
+/build-*/
+/out/
+
+# IDE / tooling
+.vs/
+.vscode/
+*.user
+CMakeUserPresets.json
+compile_commands.json
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# JUCE generated
+JUCELibraryCode/
